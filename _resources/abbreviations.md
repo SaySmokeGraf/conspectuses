@@ -335,6 +335,7 @@ ________________________________________________________________________
 - **col** - column.
 - **cond** - condition.
 - **CORS** - Cross-Origin Resource Sharing.
+- **CoW** - Copy-on-write.
 - **CRUD** - create, read, update, delete.
 - **CSS** - Cascading Style Sheets.
 - **ctrl** - control.
